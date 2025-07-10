@@ -55,7 +55,7 @@ function App() {
     <div className="min-h-screen bg-gray-100 py-10 px-4">
       <div className="max-w-2xl mx-auto">
         <h1 className="text-4xl font-bold text-center mb-6 text-blue-700">
-          💸 Expense Tracker
+          💸 Expense Tracker ertyuiojhgb
         </h1>
 
         <form
